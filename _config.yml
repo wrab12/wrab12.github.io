@@ -1,0 +1,19 @@
+url: https://wrab12.github.io
+
+# Read contents/config.yml as site.data.config
+data_dir: contents
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: false
+  smart_quotes: apos,apos,quot,quot
+
+# Do not publish each Markdown file as a separate page
+optional_front_matter:
+  enabled: false
+
+exclude:
+  - README.md
+  - LICENSE

@@ -14,27 +14,31 @@ I'm an undergraduate student in Computer Science at the University of Minnesota,
 
 ## Site structure
 
-The site is static and content-driven: page sections are written as Markdown files and parsed in the browser at load time — no build step required.
+The site is static and content-driven: page sections are written as Markdown files, and GitHub Pages (Jekyll) writes them into `index.html` when it builds the site.
 
 ```
 .
 ├── contents          # page content (edit these)
-│   ├── config.yml        # site title, copyright, header text
+│   ├── config.yml        # site title, header text, description, profile links
 │   ├── home.md           # About / Education / Experience
 │   ├── news.md           # News timeline
 │   ├── publications.md   # Publication list
+│   ├── tutorials.md      # Tutorials
 │   └── awards.md         # Awards & honors
 ├── static
 │   ├── assets/img        # background image & profile photo
 │   ├── css
 │   └── js
+├── _config.yml       # Jekyll settings
+├── robots.txt
+├── sitemap.xml
 └── index.html
 ```
 
 ## Updating content
 
 1. Edit the relevant file in `contents/`.
-2. Adjust title, copyright, and header text in `contents/config.yml`.
+2. Adjust title, header text, description and affiliation in `contents/config.yml`.
 3. Replace images in `static/assets/img/` as needed.
 4. Commit and push to `main` — GitHub Pages redeploys automatically in 1–2 minutes.
 

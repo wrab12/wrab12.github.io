@@ -3,3 +3,13 @@ page-top-title: Rui Wang
 top-section-bg-text: Computer Science & AI for Science
 home-subtitle: Rui Wang
 copyright-text: '&copy; Rui Wang 2023-2026. All Rights Reserved.'
+
+# For search engines, AI tools and link previews
+author: Rui Wang
+affiliation: University of Minnesota, Twin Cities
+description: Rui Wang is a Computer Science undergraduate at the University of Minnesota, Twin Cities, working on AI for Science, including generative models, geometric deep learning, spatial transcriptomics and protein/peptide design.
+profiles:
+  - https://github.com/wrab12
+  - https://scholar.google.com/citations?user=DEmcaloAAAAJ&hl=en
+  - https://orcid.org/0009-0001-1318-5038
+  - https://www.linkedin.com/in/rui-wang-030345289/
